@@ -1,0 +1,55 @@
+{
+  "expo": {
+    "name": "ProductVault",
+    "slug": "product-vault",
+    "version": "1.0.0",
+    "sdkVersion": "54.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#F8F9FE"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.productvault.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#F8F9FE"
+      },
+      "package": "com.productvault.app",
+      "permissions": [
+        "android.permission.RECORD_AUDIO"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "ProductVault needs access to your photos to upload product images.",
+          "cameraPermission": "ProductVault needs camera access to capture product photos."
+        }
+      ]
+    ],
+    "scheme": "product-vault",
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "3531cf45-ad09-45b5-ba33-3b5439a65e23"
+      }
+    },
+    "owner": "kennooox"
+  }
+}
